@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitación Graduación 2026 - U.E. Horizontes "B"</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --azul-oscuro: #081529;
+            --azul-medio: #102a52;
+            --celeste-claro: #a8d5f2;
+            --dorado: #e59a3c;
+            --dorado-brillante: #f7b955;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: linear-gradient(180deg, var(--azul-oscuro) 0%, #0d2242 50%, var(--azul-oscuro) 100%);
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, .titulo-dorado {
+            font-family: 'Cinzel', serif;
+            color: var(--dorado);
+            text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
+        }
+
+        /* Sección Portada */
+        .hero-section {
+            background: radial-gradient(circle at center, rgba(22, 62, 115, 0.85) 0%, rgba(8, 21, 41, 0.98) 100%);
+            border-bottom: 3px solid var(--dorado);
+            padding: 3.5rem 1rem;
+            position: relative;
+        }
+
+        .emblema-box {
+            border: 2px solid var(--dorado);
+            border-radius: 50%;
+            width: 140px;
+            height: 140px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: rgba(8, 21, 41, 0.8);
+            box-shadow: 0 0 20px rgba(229, 154, 60, 0.35);
+            margin: 0 auto;
+        }
+
+        /* Tarjeta Celeste estilo tríptico */
+        .card-celeste {
+            background: linear-gradient(135deg, #c9e6fa 0%, #8ec5eb 100%);
+            color: #0b1c36;
+            border-radius: 16px;
+            border: 2px solid var(--dorado);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+        }
+
+        .card-celeste h2, .card-celeste h3 {
+            color: #081529;
+            text-shadow: none;
+        }
+
+        /* Tarjeta Oscura Elegante */
+        .card-oscura {
+            background: rgba(16, 42, 82, 0.65);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(229, 154, 60, 0.45);
+            border-radius: 16px;
+        }
+
+        /* Etiqueta Señor(a) */
+        .invitado-box {
+            background-color: #fffdf5;
+            border: 2px dashed var(--dorado);
+            border-radius: 10px;
+            color: #1a1a1a;
+            padding: 1rem;
+        }
+
+        /* Lista del Programa */
+        .programa-item {
+            border-bottom: 1px solid rgba(11, 28, 54, 0.15);
+            padding: 0.45rem 0;
+            font-size: 0.95rem;
+        }
+        .programa-num {
+            display: inline-block;
+            width: 28px;
+            font-weight: 700;
+            color: #081529;
+        }
+
+        /* Botón Dorado */
+        .btn-dorado {
+            background: linear-gradient(45deg, var(--dorado), var(--dorado-brillante));
+            color: #081529;
+            font-weight: 700;
+            border: none;
+            border-radius: 50px;
+            padding: 0.75rem 1.8rem;
+            box-shadow: 0 4px 15px rgba(229, 154, 60, 0.4);
+            transition: transform 0.2s;
+        }
+        .btn-dorado:hover {
+            transform: scale(1.04);
+            color: #081529;
+        }
+
+        /* Marco Foto Grupal */
+        .foto-promo-frame {
+            border: 3px solid var(--dorado);
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+        }
+
+        .lista-graduados-item {
+            background: rgba(255, 255, 255, 0.06);
+            border-left: 3px solid var(--dorado);
+            padding: 0.45rem 0.75rem;
+            border-radius: 6px;
+            font-size: 0.85rem;
+        }
+
+        /* Contenedor QR */
+        #qrcode-container {
+            background: #ffffff;
+            padding: 12px;
+            border-radius: 12px;
+            display: inline-block;
+            border: 3px solid var(--dorado);
+        }
+        #qrcode-container img {
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- PORTADA / ENCABEZADO -->
+    <header class="hero-section text-center">
+        <div class="container">
+            <div class="row justify-content-center align-items-center g-3 mb-4">
+                <!-- Escudo Colegio -->
+                <div class="col-6 col-md-3">
+                    <div class="emblema-box">
+                        <i class="bi bi-shield-shaded fs-1 text-warning"></i>
+                        <small class="fw-bold mt-1" style="font-size: 0.7rem;">ESTUDIO Y HONOR</small>
+                        <span class="badge bg-warning text-dark mt-1" style="font-size: 0.65rem;">HORIZONTES "B"</span>
+                    </div>
+                </div>
+                <!-- Emblema Promo 2026 -->
+                <div class="col-6 col-md-3">
+                    <div class="emblema-box">
+                        <i class="bi bi-award-fill fs-1 text-warning"></i>
+                        <span class="fw-bold text-warning mt-1" style="font-size: 0.85rem;">PROMO</span>
+                        <small class="text-light fw-bold">2026</small>
+                    </div>
+                </div>
+            </div>
+
+            <p class="text-uppercase mb-1 text-light fw-semibold" style="letter-spacing: 2px;">Unidad Educativa</p>
+            <h1 class="display-4 fw-bold mb-2">HORIZONTES “B”</h1>
+            <p class="lead fst-italic text-info mb-0">Promoción 2026</p>
+        </div>
+    </header>
+
+    <main class="container my-5">
+
+        <!-- SECCIÓN 1: INVITACIÓN PRINCIPAL Y UBICACIÓN REAL -->
+        <section class="card-celeste p-4 p-md-5 mb-5 text-center">
+            <h2 class="fw-bold mb-3">INVITACIÓN</h2>
+            <p class="mb-4">
+                La Dirección, Asesores, Padres de Familia y Estudiantes de la Promoción 2026 de la Unidad Educativa 
+                <strong>Horizontes “B”</strong>, saludan a Ud.(s) muy cordialmente y tienen el grato honor de invitarle(s) a presenciar el:
+            </p>
+
+            <div class="py-3 px-2 my-3 rounded" style="background-color: rgba(8, 21, 41, 0.08); border-top: 2px solid #081529; border-bottom: 2px solid #081529;">
+                <h3 class="fw-bold mb-1">SOLEMNE ACTO DE GRADUACIÓN</h3>
+                <p class="fw-bold text-uppercase mb-2" style="letter-spacing: 1px;">Dedicado a Nuestros Padres</p>
+                <p class="fst-italic mb-0 small">“Nos dieron conocimiento para volar y raíces para no olvidar... gracias por todo”</p>
+            </div>
+
+            <!-- Fecha, Hora y Lugar -->
+            <div class="row g-3 my-4 text-start justify-content-center">
+                <div class="col-md-5">
+                    <div class="p-3 bg-white bg-opacity-75 rounded-3 h-100">
+                        <h5 class="fw-bold text-dark"><i class="bi bi-calendar-event-fill text-primary me-2"></i>Fecha y Hora</h5>
+                        <p class="mb-1 fw-semibold">Miércoles 16 de diciembre de 2026</p>
+                        <p class="mb-0 text-muted"><i class="bi bi-clock me-1"></i>Horas: 15:00 pm</p>
+                    </div>
+                </div>
+                <div class="col-md-5">
+                    <div class="p-3 bg-white bg-opacity-75 rounded-3 h-100">
+                        <h5 class="fw-bold text-dark"><i class="bi bi-geo-alt-fill text-danger me-2"></i>Lugar del Evento</h5>
+                        <p class="mb-1 fw-bold">Salón de Eventos “MARCELLEZA”</p>
+                        <p class="mb-0 small text-muted">Avenida Bolivia (frente a la U.E. Bolivia) - El Alto</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Botón Directo a tu enlace real de Google Maps -->
+            <div class="mt-3">
+                <a href="https://maps.app.goo.gl/CjKnKRG5DHaDnCLG9?g_st=aw" target="_blank" rel="noopener noreferrer" class="btn btn-dorado">
+                    <i class="bi bi-geo-alt-fill me-2"></i>Abrir Ubicación en Google Maps
+                </a>
+                <p class="small mt-3 mb-0 fw-semibold">Agradecemos de antemano su gentil concurrencia.<br>El Alto, diciembre de 2026</p>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 2: GRADUADOS SEXTO "A" (FOTO Y NÓMINA) -->
+        <section class="card-oscura p-4 p-md-5 mb-5">
+            <div class="text-center mb-4">
+                <h2 class="fw-bold mb-1">GRADUADOS PROMOCIÓN 2026</h2>
+                <span class="badge bg-warning text-dark fs-6 px-3 py-2">SEXTO “A”</span>
+            </div>
+
+            <!-- Foto Grupal -->
+            <div class="row justify-content-center mb-4">
+                <div class="col-lg-10">
+                    <div class="foto-promo-frame">
+                        <!-- Asegúrate de guardar tu imagen como sexto-a.jpg en la misma carpeta -->
+                        <img src="in4.png" alt="Graduados Sexto A - Promoción 2026" class="img-fluid w-100">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Buscador rápido de graduado -->
+            <div class="row justify-content-center mb-3">
+                <div class="col-md-6">
+                    <div class="input-group">
+                        <span class="input-group-text bg-warning border-warning text-dark"><i class="bi bi-search"></i></span>
+                        <input type="text" id="buscador-graduado" class="form-control bg-dark text-light border-warning" placeholder="Buscar nombre o número de graduado...">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Nómina completa de los 23 estudiantes de Sexto "A" -->
+            <div class="row g-2" id="lista-graduados">
+                <div class="col-md-4 graduado-item"><div class="lista-graduados-item"><strong class="text-warning">1.</strong> ALANOCA QUISPE YHAMIL DANIEL</div></div>
+                <div class="col-md-4 graduado-item"><div class="lista-graduados-item"><strong class="text-warning">2.</strong> ALAVI MASSI JOHN DANIEL</div></div>
+                <div class="col-md-4 graduado-item"><div class="lista-graduados-item"><strong class="text-warning">3.</strong> APAZA LAURA DAYANA NICOL</div></div>
+                <div class="col-md-4 graduado-item"><div class="lista-graduados-item"><strong class="text-warning">4.</strong> CHAMBI HUANCA SARA NAOMI</div></div>
+                <div class="col-md-4 graduado-item"><div class="lista-graduados-item"><strong class="text-warning">5.</strong> CISNEROS AMPUERO JHON ELIO</div></div>
+                <div class="col-md-4 graduado-item"><div class="lista-graduados-item"><strong class="text-warning">6.</strong> COLQUE NUÑEZ MARCIA YOLANDA</div></div>
+                <div class="col-md-4 graduado-item"><div class="lista-graduados-item"><strong class="text-warning">7.</strong> FLORES CHINO EDDY</div></div>
+                <div class="col-md-4 graduado-item"><div class="lista-graduados-item"><strong class="text-warning">8.</strong> FLORES MENDOZA ALEXANDER SANTOS</div></div>
+                <div class="col-md-4 graduado-item"><div class="lista-graduados-item"><strong class="text-warning">9.</strong> FRANCO AJORURO GROVER ARMANDO</div></div>
+                <div class="col-md-4 graduado-item"><div class="lista-graduados-item"><strong class="text-warning">10.</strong> GONZALES HILASACA JUAN PABLO</div></div>
+                <div class="col-md-4 graduado-item"><div class="lista-graduados-item"><strong class="text-warning">11.</strong> HUAYCHO BLANCO BEIMAR</div></div>
+                <div class="col-md-4 graduado-item"><div class="lista-graduados-item"><strong class="text-warning">12.</strong> HUMIRI QUELCA ROSMERY</div></div>
+                <div class="col-md-4 graduado-item"><div class="lista-graduados-item"><strong class="text-warning">13.</strong> LOZA FERNANDEZ ROSA JULIA</div></div>
+                <div class="col-md-4 graduado-item"><div class="lista-graduados-item"><strong class="text-warning">14.</strong> MAMANI MAMANI EDMILSON PRIMO</div></div>
+                <div class="col-md-4 graduado-item"><div class="lista-graduados-item"><strong class="text-warning">15.</strong> MONZON RAPU MADELINE</div></div>
+                <div class="col-md-4 graduado-item"><div class="lista-graduados-item"><strong class="text-warning">16.</strong> OQUENDO MAQUERA SAMUEL</div></div>
+                <div class="col-md-4 graduado-item"><div class="lista-graduados-item"><strong class="text-warning">17.</strong> ORTIZ YUJRA MARIAZUL</div></div>
+                <div class="col-md-4 graduado-item"><div class="lista-graduados-item"><strong class="text-warning">18.</strong> PACO ROMERO LUIS VENANCIO</div></div>
+                <div class="col-md-4 graduado-item"><div class="lista-graduados-item"><strong class="text-warning">19.</strong> PEREZ CHOQUE STIVEN MARCELO</div></div>
+                <div class="col-md-4 graduado-item"><div class="lista-graduados-item"><strong class="text-warning">20.</strong> TARQUI CANQUI BRANDON ABDIEL</div></div>
+                <div class="col-md-4 graduado-item"><div class="lista-graduados-item"><strong class="text-warning">21.</strong> TITTO MAMANI EUNISSE ROSMERY</div></div>
+                <div class="col-md-4 graduado-item"><div class="lista-graduados-item"><strong class="text-warning">22.</strong> URUÑA CANAZA BEYMAR FERNANDO</div></div>
+                <div class="col-md-4 graduado-item"><div class="lista-graduados-item"><strong class="text-warning">23.</strong> VILLCACUTI FLORES ADONIAS ELISEO</div></div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 3: AGRADECIMIENTOS -->
+        <section class="card-oscura p-4 p-md-5 mb-5">
+            <h2 class="text-center fw-bold mb-4">AGRADECIMIENTOS</h2>
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <p><strong class="text-warning">A Dios:</strong><br>Por iluminar y guiar nuestra formación intelectual, moral y espiritual.</p>
+                    <p><strong class="text-warning">A Nuestra Patria:</strong><br>Por darnos el desafío de construir un futuro mejor y una sociedad justa, a través del estudio y trabajo.</p>
+                    <p><strong class="text-warning">A Nuestros Padres:</strong><br>Por su amor, ejemplo, sacrificio, apoyo moral y material en el proceso de formación, por estimularnos a ser mejores en el futuro.</p>
+                    <p class="mb-md-0"><strong class="text-warning">A Nuestros Profesores:</strong><br>Por formarnos en conocimientos valores y principios, por ser amigos y orientarnos para la vida.</p>
+                </div>
+                <div class="col-md-6">
+                    <p><strong class="text-warning">A Nuestro Director:</strong><br>Por reflexionar, orientar, brindar confianza apoyo incondicional e inculcarnos principios y valores.</p>
+                    <p><strong class="text-warning">A Nuestro Colegio:</strong><br>Por ser nuestro segundo hogar y acogernos en sus aulas en el proceso de formación educativa, dejándonos recuerdos inolvidables.</p>
+                    <p><strong class="text-warning">A Nuestros Compañeros:</strong><br>Por compartir alegrías, tristezas, experiencias y lazos de amistad sinceros; aunque la distancia y el tiempo nos separe, el cariño y los recuerdos perdurarán por siempre en nuestra memoria.</p>
+                </div>
+            </div>
+
+            <!-- Recuadro Señor(a) -->
+            <div class="invitado-box mt-4 text-center">
+                <span class="fw-bold fst-italic">Señor (a):</span>
+                <span class="d-inline-block border-bottom border-dark mx-2" style="width: 220px;"></span>
+                <span class="fw-bold fst-italic">Presente.-</span>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 4: PROGRAMA GENERAL (17 PUNTOS) -->
+        <section class="card-celeste p-4 p-md-5 mb-5">
+            <h2 class="text-center fw-bold mb-4">PROGRAMA</h2>
+            <div class="programa-list">
+                <div class="programa-item"><span class="programa-num">1.</span> Ingreso de los Símbolos Patrios.</div>
+                <div class="programa-item"><span class="programa-num">2.</span> Ingreso de los estudiantes de la PROMOCIÓN 2026.</div>
+                <div class="programa-item"><span class="programa-num">3.</span> Himno al Estado Plurinacional de Bolivia.</div>
+                <div class="programa-item"><span class="programa-num">4.</span> Palabras de bienvenida por el Maestro Samuel Justo Requez Nina, en representación de los asesores de la Promoción.</div>
+                <div class="programa-item"><span class="programa-num">5.</span> Himno a la Unidad Educativa Horizontes “B”.</div>
+                <div class="programa-item"><span class="programa-num">6.</span> Transición de los Símbolos Patrios a los estudiantes destacados de la pre promoción.</div>
+                <div class="programa-item"><span class="programa-num">7.</span> Palabras de agradecimiento por las tres delegadas de la Promoción, en representación de los Padres de Familia.</div>
+                <div class="programa-item"><span class="programa-num">8.</span> Entrega de Diplomas de Bachiller, Certificado de Técnico Medio y Certificado de Egreso a los flamantes bachilleres.</div>
+                <div class="programa-item"><span class="programa-num">9.</span> Número especial (danza).</div>
+                <div class="programa-item"><span class="programa-num">10.</span> Palabras de agradecimiento y despedida por los 3 presidentes de la Promoción 2026.</div>
+                <div class="programa-item"><span class="programa-num">11.</span> Entrega de presentes por los padres de familia de la Promoción a la Unidad Educativa Horizontes “B”.</div>
+                <div class="programa-item"><span class="programa-num">12.</span> Número especial.</div>
+                <div class="programa-item"><span class="programa-num">13.</span> Palabras de circunstancias por el Lic. Julio Yujra Quispe, Director de la Unidad Educativa Horizontes “B”.</div>
+                <div class="programa-item"><span class="programa-num">14.</span> Salida de los símbolos patrios.</div>
+                <div class="programa-item"><span class="programa-num">15.</span> Canción de despedida “Un beso y una flor”.</div>
+                <div class="programa-item"><span class="programa-num">16.</span> Brindis de honor a cargo de la Maestra Ana Griselda Quispe Ali.</div>
+                <div class="programa-item border-0"><span class="programa-num">17.</span> Desconcentración.</div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 5: DIRECTIVAS -->
+        <section class="row g-4 mb-5">
+            <!-- Directiva PPFF -->
+            <div class="col-md-7">
+                <div class="card-oscura p-4 h-100">
+                    <h4 class="titulo-dorado fw-bold text-center mb-3">DIRECTIVA PPFF DE LA PROMOCIÓN 2026</h4>
+                    <table class="table table-dark table-sm table-borderless small mb-0" style="--bs-table-bg: transparent;">
+                        <tbody>
+                            <tr><td class="text-warning fw-bold">6to A</td><td>Sra. Viviana Massi de Alavi</td><td class="text-info">Presidenta</td></tr>
+                            <tr><td class="text-warning fw-bold">6to A</td><td>Sra. Honorina Ampuero Aranda</td><td class="text-info">Vice Presidenta</td></tr>
+                            <tr><td class="text-warning fw-bold">6to B</td><td>Sra. Sariela Mamani Arias</td><td class="text-info">Presidenta</td></tr>
+                            <tr><td class="text-warning fw-bold">6to B</td><td>Sra. Sylvia Canoa Quispe</td><td class="text-info">Vice Presidenta</td></tr>
+                            <tr><td class="text-warning fw-bold">6to C</td><td>Sra. Mónica Mamani Rodas</td><td class="text-info">Presidenta</td></tr>
+                            <tr><td class="text-warning fw-bold">6to C</td><td>Sra. Ana Gutiérrez</td><td class="text-info">Vice Presidenta</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Junta Escolar -->
+            <div class="col-md-5">
+                <div class="card-oscura p-4 h-100">
+                    <h4 class="titulo-dorado fw-bold text-center mb-3">JUNTA ESCOLAR 2026</h4>
+                    <table class="table table-dark table-sm table-borderless small mb-0" style="--bs-table-bg: transparent;">
+                        <tbody>
+                            <tr><td>Sra. María Huanca</td><td class="text-info">Presidenta</td></tr>
+                            <tr><td>Sr. Rolando Andrade Patzi</td><td class="text-info">Vice Presidente</td></tr>
+                            <tr><td>Sr. Rolando Bilbao</td><td class="text-info">Strio. Actas</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER CON GENERADOR QR LOCAL QUE NO FALLA -->
+    <!-- FOOTER CON UN SOLO CÓDIGO QR DIRECTO A GOOGLE MAPS -->
+    <footer class="text-center py-5 border-top border-warning border-opacity-50" style="background-color: #050e1c;">
+        <div class="container">
+            <h5 class="titulo-dorado fw-bold mb-2">UBICACIÓN DEL EVENTO (QR)</h5>
+            <p class="small text-light mb-3">Escanea este código QR desde cualquier celular para abrir Google Maps (Salón MARCELLEZA)</p>
+
+            <div class="d-block mb-3">
+                <div id="qrcode-container"></div>
+            </div>
+
+            <p class="small text-muted mb-0">Unidad Educativa Horizontes “B” • Promoción 2026</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Librería QRCode.js para generar QR localmente -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const urlMapa = "https://maps.app.goo.gl/CjKnKRG5DHaDnCLG9?g_st=aw";
+            const qrContainer = document.getElementById("qrcode-container");
+
+            qrContainer.innerHTML = "";
+            new QRCode(qrContainer, {
+                text: urlMapa,
+                width: 170,
+                height: 170,
+                colorDark: "#081529",
+                colorLight: "#ffffff",
+                correctLevel: QRCode.CorrectLevel.H
+            });
+
+            // Filtro buscador para la lista de graduados
+            const buscador = document.getElementById("buscador-graduado");
+            const items = document.querySelectorAll(".graduado-item");
+
+            if (buscador) {
+                buscador.addEventListener("keyup", function() {
+                    const filtro = buscador.value.toLowerCase();
+                    items.forEach(function(item) {
+                        const texto = item.textContent.toLowerCase();
+                        item.style.display = texto.includes(filtro) ? "" : "none";
+                    });
+                });
+            }
+        });
+    </script>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Librería QRCode.js para generar QR localmente sin errores -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const urlMapa = "https://maps.app.goo.gl/CjKnKRG5DHaDnCLG9?g_st=aw";
+            const qrContainer = document.getElementById("qrcode-container");
+            const qrDescripcion = document.getElementById("qr-descripcion");
+            const btnMapa = document.getElementById("btn-qr-mapa");
+            const btnWeb = document.getElementById("btn-qr-web");
+
+            function generarQR(texto) {
+                qrContainer.innerHTML = "";
+                new QRCode(qrContainer, {
+                    text: texto,
+                    width: 160,
+                    height: 160,
+                    colorDark : "#081529",
+                    colorLight : "#ffffff",
+                    correctLevel : QRCode.CorrectLevel.H
+                });
+            }
+
+            // Por defecto muestra el QR de Google Maps (funciona incluso en local)
+            generarQR(urlMapa);
+
+            btnMapa.addEventListener("click", function() {
+                generarQR(urlMapa);
+                qrDescripcion.textContent = "Escanea para abrir la ubicación exacta en Google Maps (Salón MARCELLEZA)";
+                btnMapa.className = "btn btn-warning fw-bold";
+                btnWeb.className = "btn btn-outline-warning";
+            });
+
+            btnWeb.addEventListener("click", function() {
+                const urlActual = window.location.href;
+                if (urlActual.startsWith("file://")) {
+                    qrDescripcion.textContent = "Nota: Sube esta página a internet (GitHub Pages o Netlify) para que este QR abra la web desde cualquier celular.";
+                    generarQR(urlMapa);
+                } else {
+                    qrDescripcion.textContent = "Escanea para abrir esta invitación digital en tu celular";
+                    generarQR(urlActual);
+                }
+                btnWeb.className = "btn btn-warning fw-bold";
+                btnMapa.className = "btn btn-outline-warning";
+            });
+
+            // Filtro buscador para la lista de graduados
+            const buscador = document.getElementById("buscador-graduado");
+            const items = document.querySelectorAll(".graduado-item");
+
+            buscador.addEventListener("keyup", function() {
+                const filtro = buscador.value.toLowerCase();
+                items.forEach(function(item) {
+                    const texto = item.textContent.toLowerCase();
+                    item.style.display = texto.includes(filtro) ? "" : "none";
+                });
+            });
+        });
+    </script>
+</body>
+</html>
